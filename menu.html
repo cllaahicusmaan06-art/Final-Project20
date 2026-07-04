@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Responsive Gallery</title>
+ <style>
+    *{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+body{
+font-family:Arial;
+background:white;
+}
+body {
+    background-image: url(cov4.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+header{
+    background:black;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    padding:20px;
+}
+
+.logo h2{
+    color:gold;
+    margin:0;
+}
+
+.logo p{
+    margin:0;
+}
+
+
+.title{
+text-align:center;
+margin:20px;
+color: gold;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.gallery{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:20px;
+padding:20px;
+}
+
+.card{
+width:250px;
+background:white;
+border-radius:10px;
+overflow:hidden;
+box-shadow:0 0 10px gray;
+text-align:center;
+}
+
+.card img{
+width:100%;
+height:180px;
+object-fit:cover;
+}
+
+.card h2{
+margin:10px;
+}
+
+.card p{
+padding:10px;
+}
+span{
+    color: green;
+}
+nav a{
+    text-decoration: none;
+    margin: 14px;
+    color: white;
+}
+nav a:hover{
+    color: gold;
+}
+
+ </style>
+</head>
+
+<body>
+    <header>
+         <div class="logo">
+        <h2>SAMAFALE</h2>
+        <p>Restaurant</p>
+    </div>
+
+    
+     <nav>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="book.html">Book</a>
+        <a href="contact.html">Contact</a>
+        <a href="about.html">About</a>
+    </nav>
+    </header>
+
+
+<h1 class="title">menu </h1>
+<div class="gallery">
+
+<div class="card">
+<img src="pizza.jpg" width="260px" height="300px">
+<h2>Pizza</h2>
+<p>Biisadu waa mid ka mid ah cuntooyinka ugu caansan dunida. 
+    Waxaa laga sameeyaa cajiin, maraqa yaanyada, farmaajo,
+     iyo waxyaabo kala duwan oo dusha lagu saaro. Dad badan waxay jecel yihiin inay biisada la cunaan qoyskooda iyo saaxiibadood. Biisada waxaa lagu samayn karaa guriga ama waxaa laga iibsan karaa maqaayad. Biisada aan ugu jeclahay waa tan farmaajada iyo digaagga, sababtoo ah aad bay u macaan tahay.</p>
+     <span>lacagta:4$</span>
+</div>
+
+<div class="card">
+<img src="burger.jpg" width="260px" height="300px">
+<h2>Burger</h2>
+<p>Burger waa cunto caan ah oo ay dad badan jecel yihiin.
+     Waxaa lagu sameeyaa rooti, hilib, khudaar, iyo suugo. Burger-ka waxaa laga cuni karaa maqaayadaha ama guriga ayaa lagu diyaarin karaa. Dad badan waxay la cunaan baradho shiilan iyo cabitaan.
+     Burger-ka aan ugu jeclahay waa kan digaagga sababtoo ah aad buu u macaan yahay.</p>
+     <span>lacagta:3.5$</span>
+</div>
+
+<div class="card">
+<img src="shuwerma.jpg" width="260px" height="300px">
+<h2>shawerma</h2>
+<p>Shaahu waa cabitaan ay dad badan maalin kasta cabbaan. Waxaa laga sameeyaa caleenta shaaha iyo biyo kulul. Dadka qaar waxay ku daraan sonkor ama caano si uu u dhadhamo.
+     Shaaha waxaa badanaa la cabbaa subaxdii ama galabtii. Waxaan jeclahay shaaha sababtoo ah waa macaan oo nasasho ayuu i siiyaa.</p>
+     <span>lacagta:4$</span>
+</div>
+
+<div class="card">
+<img src="pasta.jpg" width="260px" height="300px">
+<h2>Pasta</h2>
+<p>Baastadu waa cunto ay dad badan dunida ka jecel yihiin. Waxaa lagu kariyaa maraq iyo suugo kala duwan. Dad badan waxay ku daraan hilib, digaag, ama khudaar.
+     Baastada waxaa lagu cuni karaa qadada ama cashada. Waxaan jeclahay baastada sababtoo ah waa macaan oo si fudud ayaa loo diyaariyaa.</p>
+     <span>lacagta:6$</span>
+</div>
+
+<div class="card">
+<img src="rice and chicken.jpg" width="260px" height="300px">
+<h2>rice and chiken</h2>
+<p>Keeggu waa macmacaan ay dad badan jecel yihiin. Waxaa laga sameeyaa bur, ukun, sonkor, iyo caano. Keegga waxaa badanaa lagu cunaa maalmaha dhalashada iyo munaasabadaha kale. Waxaa jira noocyo badan oo keeg ah sida shukulaatada iyo vanilada.
+     Waxaan jeclahay keegga shukulaatada sababtoo ah aad buu u macaan yahay.</p>
+     <span>lacagta:5$</span>
+</div>
+
+<div class="card">
+<img src="juice.jpg" width="260px" height="300px">
+<h2>Juice</h2>
+<p>Casiirku waa cabitaan caafimaad leh oo laga sameeyo miro cusub. Waxaa jira noocyo badan sida casiirka liinta, cambe, iyo tufaaxa. Dad badan waxay cabbaan casiirka si ay u helaan fiitamiino. Casiirka waxaa lagu cabbaa xilliyada cuntada ama marka la harraado. 
+    Waxaan jeclahay casiirka cambe sababtoo ah waa macaan oo nafaqo leh.</p>
+   <span>lacagta:3$</span>
+</div>
+
+<div class="card">
+<img src="chicken.jpg" width="260px" height="300px">
+<h2>Chicken</h2>
+<p>Digaaggu waa cunto ay dad badan jecel yihiin. Waxaa loo karin karaa siyaabo kala duwan sida shiilid ama dubid. Digaaggu wuxuu ka kooban yahay borotiin badan oo jirka waxtar u leh.
+     Dad badan waxay la cunaan bariis ama rooti. Waxaan jeclahay digaagga sababtoo ah waa macaan oo nafaqo leh.</p>
+     <span>lacagta:4.5$</span>
+</div>
+
+<div class="card">
+<img src="cabitan.jpg" height="200px" width="300px">
+<h2>cabitaan</h2>
+<p>Qaxwadu waa cabitaan ay dad badan jecel yihiin. Waxaa laga sameeyaa miraha qaxwada oo la dubay lana shiiday. Dad badan waxay cabbaan qaxwada subaxdii si ay u dareemaan firfircooni.
+     Qaar waxay ku daraan sonkor ama caano. Waxaan jeclahay qaxwada sababtoo ah way udgoon tahay oo dhadhan fiican ayay leedahay.</p>
+     <span>lacagta:2$</span>
+</div><hr>
+<div>
+        <footer style="text-align: center; color: black;">
+        <p>&copy;2026 Sama-Fale Restourant</p>
+    </footer>
+</div>
+
+</body>
+</html>

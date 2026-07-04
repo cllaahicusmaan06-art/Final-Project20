@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="so">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAMA-FALE | Book a Table</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, sans-serif;
+        }
+
+        body{
+            background-image: url(cov4.jpg);
+            margin: 0;
+            justify-content: center;
+            
+            align-items: center;
+        }
+        header{
+    background:black;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    padding:20px;
+}
+
+.logo h2{
+    color:gold;
+    margin:0;
+}
+
+.logo p{
+    margin:0;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+}
+
+nav a:hover{
+    color:gold;
+}
+
+        .booking-box{
+            background:#fff;
+            width:450px;
+            margin: 60px auto;
+            padding:35px;
+            border-radius:15px;
+            box-shadow:0 0 20px rgba(0,0,0,0.3);
+        }
+
+        h1{
+            text-align:center;
+            color:#d35400;
+            margin-bottom:10px;
+        }
+
+        p{
+            text-align:center;
+            color:#666;
+            margin-bottom:25px;
+        }
+
+        .input-group{
+            margin-bottom:15px;
+        }
+
+        input, select{
+            width:100%;
+            padding:12px;
+            border:1px solid #ccc;
+            border-radius:8px;
+            font-size:16px;
+        }
+
+        button{
+            width:100%;
+            padding:14px;
+            border:none;
+            background:#d35400;
+            color:white;
+            font-size:18px;
+            border-radius:8px;
+            cursor:pointer;
+            transition:0.3s;
+        }
+
+        button:hover{
+            background:#a04000;
+        }
+    </style>
+</head>
+<body>
+<header>
+
+    <div class="logo">
+        <h2>SAMAFALE</h2>
+        <p>Restaurant</p>
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="book.html">Book</a>
+        <a href="contact.html">Contact</a>
+        <a href="about.html">About</a>
+    </nav>
+
+</header>
+
+    <div class="booking-box">
+        <h1>SAMA-FALE</h1>
+        <p>Book Your Table Now</p>
+
+        <form>
+            <div class="input-group">
+                <input type="text" placeholder="Full Name" required>
+            </div>
+
+            <div class="input-group">
+                <input type="email" placeholder="Email Address" required>
+            </div>
+
+            <div class="input-group">
+                <input type="tel" placeholder="Phone Number" required>
+            </div>
+
+            <div class="input-group">
+                <input type="date" required>
+            </div>
+
+            <div class="input-group">
+                <input type="time" required>
+            </div>
+
+            <div class="input-group">
+                <select required>
+                    <option>Select Guests</option>
+                    <option>1 Person</option>
+                    <option>2 Persons</option>
+                    <option>3 Persons</option>
+                    <option>4 Persons</option>
+                    <option>5+ Persons</option>
+                </select>
+            </div>
+
+            <button type="submit">Reserve Table</button>
+        </form>
+    </div>
+        <footer style="text-align: center; color: white;">
+        <p>&copy;2026 Sama-Fale Restourant</p>
+    </footer>
+
+</body>
+</html>
